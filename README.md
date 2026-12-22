@@ -62,3 +62,4 @@ Set the Window before touching the Bass level, every time. It is the one habit t
 Waves and Renaissance Bass are trademarks of Waves Audio Ltd. This page is an independent write-up and is not affiliated with or endorsed by the vendor.
 
 <!-- m:c94ef5d52f -->
+
